@@ -8,7 +8,7 @@ const ctx = await esbuild.context({
   format: "cjs",
   platform: "browser",
   target: "es2020",
-  outfile: "main.js",
+  outfile: "release/main.js",
   external: ["obsidian"],
   sourcemap: false,
   logLevel: "info",
