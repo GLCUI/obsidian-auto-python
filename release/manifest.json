@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-auto-python",
+  "name": "Auto Python Fence",
+  "version": "0.1.0",
+  "minAppVersion": "1.12.7",
+  "description": "Automatically marks unlabeled fenced code blocks as python when their content looks like Python.",
+  "author": "cuigl",
+  "isDesktopOnly": false
+}

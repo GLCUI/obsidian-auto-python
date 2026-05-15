@@ -1,0 +1,27 @@
+{
+  "name": "obsidian-auto-python",
+  "version": "0.1.0",
+  "description": "Obsidian plugin that auto-labels unlabeled fenced code blocks as python when their content looks like Python.",
+  "main": "main.js",
+  "scripts": {
+    "build": "node esbuild.config.mjs --ignoreConfig",
+    "dev": "node esbuild.config.mjs --watch --ignoreConfig",
+    "test:detector": "tsc --ignoreConfig src/detector.ts src/detectionCases.ts src/main.ts src/triggerCases.ts --outDir tmp-test --module commonjs --target es2020 --types node --esModuleInterop --skipLibCheck && node tmp-test/detector.js && node tmp-test/triggerCases.js"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "python",
+    "markdown"
+  ],
+  "author": "cuigl",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "esbuild": "^0.27.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "obsidian": "^1.8.10"
+  }
+}
