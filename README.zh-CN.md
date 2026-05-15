@@ -14,11 +14,10 @@
 
 安装到 Obsidian
 1. 打开你的 vault 目录。
-2. 把 `release/` 里的构建文件复制到 `.obsidian/plugins/obsidian-auto-python/`。
-3. 需要复制的文件：
+2. 把需要的文件复制到 `.obsidian/plugins/obsidian-auto-python/`。
+3. 需要的文件包括：
    - `main.js`
    - `manifest.json`
-   - `versions.json`
 4. 回到 Obsidian，打开 Settings -> 第三方插件。
 5. 关闭安全模式。
 6. 启用 `Auto Python Fence` 插件。

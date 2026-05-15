@@ -14,11 +14,10 @@ Hotkey setup
 
 Install into Obsidian
 1. Open your vault folder.
-2. Copy the built files from `release/` into `.obsidian/plugins/obsidian-auto-python/`.
-3. Required files:
+2. Copy the Required files into `.obsidian/plugins/obsidian-auto-python/`.
+3. Required files included:
    - `main.js`
    - `manifest.json`
-   - `versions.json`
 4. In Obsidian, go to Settings -> Community plugins.
 5. Turn off Restricted mode.
 6. Enable `Auto Python Fence`.
