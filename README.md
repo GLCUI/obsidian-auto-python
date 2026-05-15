@@ -29,5 +29,4 @@ Development
 - Watch: `npm run dev`
 - Test: `npm run test:detector`
 
-Release
-- Release artifacts are generated in `release/`.
+

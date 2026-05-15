@@ -1,6 +1,6 @@
 {
   "name": "obsidian-auto-python",
-  "version": "0.1.0",
+  "version": "1.0.1",
   "description": "Obsidian plugin that auto-labels unlabeled fenced code blocks as python when their content looks like Python.",
   "main": "main.js",
   "scripts": {

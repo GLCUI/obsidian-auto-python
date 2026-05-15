@@ -29,5 +29,3 @@
 - 监听开发：`npm run dev`
 - 测试：`npm run test:detector`
 
-Release
-- 发布产物位于 `release/` 目录。
